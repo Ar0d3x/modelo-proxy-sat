@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Si usas este software, por favor cítalo usando estos metadatos."
 title: "Modelo proxy de fiscalización algorítmica del SAT"
 subtitle: "Anexo técnico de la tesis: Gobernanza de la IA en la Administración Tributaria en México"
-version: 3.0.0
-date-released: 2026-06-14
+version: 3.0.1
+date-released: 2026-12-11
 doi: 10.5281/zenodo.20617923
 license: CC-BY-4.0
 authors:
