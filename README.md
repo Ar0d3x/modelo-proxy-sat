@@ -2,7 +2,7 @@
 
 **Anexo técnico de la tesis doctoral:** *Gobernanza de la IA en la Administración Tributaria en México*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20617924.svg)](https://doi.org/10.5281/zenodo.20617924)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20617923.svg)](https://doi.org/10.5281/zenodo.20617923)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 
@@ -20,7 +20,7 @@ Ecosistema completo de la investigación:
 | Componente | Plataforma | Enlace |
 |---|---|---|
 | Proyecto de investigación | OSF | [osf.io/cxwjt](https://osf.io/cxwjt) |
-| Anexo técnico (este repo) | Zenodo + GitHub | [DOI](https://doi.org/10.5281/zenodo.20617924) |
+| Anexo técnico (este repo) | Zenodo + GitHub | [DOI](https://doi.org/10.5281/zenodo.20617923) |
 | Tracker EFOS/EDOS en vivo | GitHub | [sat-efos-tracker](https://github.com/Ar0d3x/sat-efos-tracker) |
 | Análisis del listado 69-B | GitHub | [Analisis_Contribuyentes_69B_SAT](https://github.com/Ar0d3x/Analisis_Contribuyentes_69B_SAT) |
 
@@ -178,7 +178,7 @@ El encuadre de las técnicas reproducidas en este anexo se apoya en la literatur
 
 **APA 7 (software):**
 
-> Nieto Olvera, P.D. (2026). *Modelo proxy de fiscalización algorítmica del SAT: Anexo técnico de la tesis "Gobernanza de la IA en la Administración Tributaria en México"* (Versión 3.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20617924
+> Nieto Olvera, P.D. (2026). *Modelo proxy de fiscalización algorítmica del SAT: Anexo técnico de la tesis "Gobernanza de la IA en la Administración Tributaria en México"* (Versión 3.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20617923
 
 Véase también el archivo [`CITATION.cff`](CITATION.cff) para metadatos de cita legibles por máquina.
 
